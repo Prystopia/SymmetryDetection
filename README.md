@@ -14,8 +14,6 @@ The information contained is what I can gather from running my project and some 
 
 Quick sample showing how to detect the symmetries for a unit cube, code can be found in the e2e project.
 
-### Original Image
-
 ```csharp
 
 //build the unit cube as a point cloud
